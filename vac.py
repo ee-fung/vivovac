@@ -152,8 +152,6 @@ def undo(rows):
 
 
 def report(outcomes):
-    for row, label in outcomes:
-        print(f"{label}\t{row.package}")
     counts = Counter(label for _, label in outcomes)
     labels = [label for _, label, _ in STEPS.values() if counts[label]]
     parts = [f"{label} {counts[label]} 个" for label in labels]
