@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""卸载 OriginOS 预装软件，并开关静默安装。"""
+"""卸载 OriginOS 预装软件，并开关静默安装与智慧桌面。"""
 
 import argparse
 import csv
@@ -12,6 +12,7 @@ from pathlib import Path
 
 TIMEOUT = 8
 SILENT_INSTALL = "persist.sys.adb.install.debug"
+HIBOARD = "hiboard_enabled"
 FIELDS = ("package", "action", "removal", "reason")
 
 
@@ -81,6 +82,13 @@ def silent_install(value):
         raise RuntimeError(f"静默安装开关没生效，读回来是 {actual or '空'}，已中止。")
 
 
+def hiboard(value):
+    shell(f"settings put system {HIBOARD} {value}")
+    actual = shell(f"settings get system {HIBOARD}").stdout.strip()
+    if actual != value:
+        raise RuntimeError(f"智慧桌面开关没生效，读回来是 {actual or '空'}，已中止。")
+
+
 def uninstall_gate():
     broadcast = shell(
         "am broadcast -a vivo.intent.action.ADB_UN_INSTALL_VERIFY_SUC -p android"
@@ -111,6 +119,7 @@ def apply(rows):
     require_device()
     silent_install("1")
     uninstall_gate()
+    hiboard("0")
     installed = packages()
     plan = [(row, "uninstall" if row.package in installed else "absent") for row in rows]
     for row, step in plan:
@@ -124,6 +133,7 @@ def apply(rows):
 def undo(rows):
     require_device()
     silent_install("0")
+    hiboard("1")
     installed = packages()
     disabled = packages("-d")
     known = packages("-u")
@@ -152,7 +162,7 @@ def report(outcomes):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="卸载 OriginOS 预装软件，并开关静默安装。")
+    parser = argparse.ArgumentParser(description="卸载 OriginOS 预装软件，并开关静默安装与智慧桌面。")
     parser.add_argument("command", choices=("apply", "undo"), help="apply 清理，undo 还原")
     args = parser.parse_args()
     try:
