@@ -241,7 +241,6 @@
 | com.vivo.smartmultiwindow | uninstalled | Expert | 智能多任务。 |
 | com.vivo.smartoffice | uninstalled | OEM | 预装文档应用。 |
 | com.vivo.smartremote | uninstalled | OEM | 智能遥控。 |
-| com.vivo.smartshot | uninstalled | Expert | 智能截图。 |
 | com.vivo.translator | uninstalled | OEM | 预装翻译应用。 |
 | com.vivo.visionaid.builtin | uninstalled | OEM | 相机视觉辅助组件。 |
 | com.vivo.vivoconsole | uninstalled | OEM | 开发者控制台。 |
