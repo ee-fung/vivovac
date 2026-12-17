@@ -141,7 +141,6 @@
 | com.android.cts.ctsshim | uninstalled | Advanced | 厂商兼容性测试组件。 |
 | com.android.health.connect.backuprestore | uninstalled | Advanced | 健康数据备份恢复功能。 |
 | com.android.healthconnect.controller | uninstalled | Advanced | 健康数据与访问权限管理应用。 |
-| com.android.mms | uninstalled | Advanced | 默认短信应用，可由QKSMS等替代。 |
 | com.android.providers.downloads.ui | uninstalled | Advanced | 下载管理界面，可能含广告跟踪。 |
 | com.android.sharedstoragebackup | uninstalled | Advanced | 共享存储备份组件。 |
 | com.android.systemui.overlay.common | uninstalled | Advanced | 首次设置快捷方式相关资源覆盖。 |

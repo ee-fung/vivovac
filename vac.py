@@ -14,6 +14,8 @@ TIMEOUT = 8
 SILENT_INSTALL = "persist.sys.adb.install.debug"
 HIBOARD = "hiboard_enabled"
 FIELDS = ("package", "action", "removal", "reason")
+# 收到短信时系统信息靠这个组件把默认短信应用换回去，apply 停用它，undo 恢复。
+SMS_ROLE_GUARD = "com.android.mms/com.vivo.mms.smart.provider.MmsServiceProvider"
 
 
 @dataclass(frozen=True)
@@ -124,6 +126,7 @@ def apply(rows):
     plan = [(row, "uninstall" if row.package in installed else "absent") for row in rows]
     for row, step in plan:
         execute(row, step)
+    mutate(f"pm disable --user 0 {SMS_ROLE_GUARD}", "new state: disabled")
     after = packages()
     return [
         (row, "失败" if row.package in after else STEPS[step][1]) for row, step in plan
@@ -148,6 +151,7 @@ def undo(rows):
         else:
             step = "present"
         outcomes.append((row, STEPS[step][1] if execute(row, step) else "失败"))
+    mutate(f"pm enable --user 0 {SMS_ROLE_GUARD}", "new state: enabled")
     return outcomes
 
 
