@@ -1,0 +1,257 @@
+package	action	removal	reason
+android.overlay.vivoresrro	uninstall	Recommended	仅含取消选项文本的资源覆盖。
+com.amap.android.location	uninstall	Recommended	高德中文定位组件，系统定位不依赖它。
+com.android.BBKCrontab	uninstall	Recommended	定时任务调度组件。
+com.android.VideoPlayer	uninstall	Recommended	vivo 视频播放器，可由其他播放器替代。
+com.android.adservices.api	uninstall	Recommended	Android 广告服务 API，默认未启用。
+com.android.bbklog	uninstall	Recommended	日志收集组件。
+com.android.egg	uninstall	Recommended	Android 版本彩蛋。
+com.android.ext.adservices.api	uninstall	Recommended	Android 14 广告服务组件。
+com.android.federatedcompute.services	uninstall	Recommended	学习用户数据的设备端联邦计算服务。
+com.android.ondevicepersonalization.services	uninstall	Recommended	广告隐私沙盒的设备端个性化服务。
+com.android.theme.font.notoserifsource	uninstall	Recommended	Noto Serif 字体资源。
+com.android.traceur	uninstall	Recommended	面向开发者的系统跟踪工具。
+com.android.vivo.tws.vivotws	uninstall	Recommended	vivo TWS 耳机支持组件。
+com.baidu.BaiduMap	uninstall	Recommended	百度地图第三方应用。
+com.baidu.map.location	uninstall	Recommended	百度网络定位组件。
+com.baidu.searchbox	uninstall	Recommended	百度搜索应用。
+com.bbk.SuperPowerSave	uninstall	Recommended	超级省电可选功能。
+com.bbk.cloud	uninstall	Recommended	vivo 云服务。
+com.bbk.iqoo.logsystem	uninstall	Recommended	用户体验遥测，可能影响试用版系统升级。
+com.bbk.photoframewidget	uninstall	Recommended	相框桌面小部件。
+com.bbk.theme	uninstall	Recommended	主题字体壁纸服务，移除后不能更换主题。
+com.dragon.read	uninstall	Recommended	第三方中文阅读应用。
+com.eg.android.AlipayGphone	uninstall	Recommended	支付宝第三方应用。
+com.goodix	uninstall	Recommended	指纹和传感器隐藏测试组件。
+com.goodix.deltadiff	uninstall	Recommended	设备测试组件。
+com.google.android.accessibility.switchaccess	uninstall	Recommended	开关控制无障碍应用，可替代。
+com.google.android.onetimeinitializer	uninstall	Recommended	首次开机后的 Google 初始化组件。
+com.google.ar.core	uninstall	Recommended	Google AR 服务，不运行 AR 应用时可移除。
+com.mobiletools.systemhelper	uninstall	Recommended	双卡应用信息相关的隐藏辅助组件。
+com.qiyi.video	uninstall	Recommended	爱奇艺第三方应用。
+com.qti.confuridialer	uninstall	Recommended	隐藏的 SIP/VoIP 会议拨号组件。
+com.qti.diagservices	uninstall	Recommended	连接电脑后运行的硬件诊断服务。
+com.qti.qcc	uninstall	Recommended	高通日志、测试和分析组件。
+com.qti.service.colorservice	uninstall	Recommended	可选的显示颜色服务。
+com.qualcomm.atfwd	uninstall	Recommended	向调制解调器转发 AT 命令，存在攻击面。
+com.qualcomm.atfwd2	uninstall	Recommended	向调制解调器转发 AT 命令，存在攻击面。
+com.qualcomm.location	uninstall	Recommended	向高通发送位置和设备遥测。
+com.qualcomm.qti.devicestatisticsservice	uninstall	Recommended	收集手机使用情况统计。
+com.qualcomm.qti.qcolor	uninstall	Recommended	高通增强色彩组件，非必要。
+com.qualcomm.qti.qms.service.connectionsecurity	uninstall	Recommended	高通质量管理遥测服务。
+com.qualcomm.qti.qms.service.trustzoneaccess	uninstall	Recommended	高通 QMS 日志遥测组件。
+com.qualcomm.qti.remoteSimlockAuth	uninstall	Recommended	远程 eSIM 锁认证组件。
+com.qualcomm.qti.ridemodeaudio	uninstall	Recommended	驾驶模式隐藏音频组件。
+com.qualcomm.qti.server.qtiwifi	uninstall	Recommended	用于采集分析数据的 Wi-Fi 服务。
+com.qualcomm.qti.server.wigig.tethering.rro	uninstall	Recommended	罕用的 WiGig 网络共享覆盖配置。
+com.qualcomm.qti.simcontacts	uninstall	Recommended	隐藏的 SIM 卡联系人编辑器。
+com.qualcomm.qti.uim	uninstall	Recommended	R-UIM 远程 SIM 锁后台服务。
+com.qualcomm.qti.uimGbaApp	uninstall	Recommended	R-UIM 卡 GBA 服务。
+com.qualcomm.qti.xrvd.service	uninstall	Recommended	面向开发者的 XRVD 测试服务。
+com.qualcomm.uimremoteclient	uninstall	Recommended	R-UIM 卡远程客户端组件。
+com.qualcomm.uimremoteserver	uninstall	Recommended	R-UIM 卡远程服务端组件。
+com.quicinc.voice.activation	uninstall	Recommended	高通常开语音助手检测。
+com.rongcard.eid	uninstall	Recommended	面向中国的电子身份组件。
+com.sina.weibo	uninstall	Recommended	微博第三方应用。
+com.smile.gifmaker	uninstall	Recommended	快手第三方应用。
+com.ss.android.article.news	uninstall	Recommended	今日头条第三方应用。
+com.ss.android.ugc.aweme	uninstall	Recommended	抖音第三方应用。
+com.touchscreen.vtstouchscreencheck	uninstall	Recommended	触摸屏测试组件。
+com.unionpay.tsmservice	uninstall	Recommended	面向中国的银联服务。
+com.vivo.SmartKey	uninstall	Recommended	快捷操作可选功能。
+com.vivo.abe	uninstall	Recommended	第三方音乐应用可使用的音效服务。
+com.vivo.alphacamera	uninstall	Recommended	相机工程调试和日志服务。
+com.vivo.assistant	uninstall	Recommended	vivo 语音助手。
+com.vivo.audiofx	uninstall	Recommended	系统音效可选组件。
+com.vivo.browser	uninstall	Recommended	含跟踪器的 vivo 浏览器，可替代。
+com.vivo.compass	uninstall	Recommended	vivo 指南针应用。
+com.vivo.cota	uninstall	Recommended	推荐、日志和广告服务。
+com.vivo.daemonService	uninstall	Recommended	vivo 后台安全服务。
+com.vivo.desktopstickers	uninstall	Recommended	桌面图片贴纸功能。
+com.vivo.devicereg	uninstall	Recommended	隐藏的 IMS 调试组件。
+com.vivo.doubleinstance	uninstall	Recommended	应用分身功能。
+com.vivo.doubletimezoneclock	uninstall	Recommended	双时区时钟小部件。
+com.vivo.dream.clock	uninstall	Recommended	时钟屏保。
+com.vivo.dream.weather	uninstall	Recommended	天气屏保。
+com.vivo.easyshare	uninstall	Recommended	手机间互传应用。
+com.vivo.epm	uninstall	Recommended	崩溃提示组件。
+com.vivo.favorite	uninstall	Recommended	依赖云服务的剪贴板收藏功能。
+com.vivo.findphone	uninstall	Recommended	vivo 查找手机服务，移除前需退出账号。
+com.vivo.fingerprintvit	uninstall	Recommended	指纹测试组件。
+com.vivo.floatingball	uninstall	Recommended	悬浮球可选功能。
+com.vivo.fuelsummary	uninstall	Recommended	电池测试组件。
+com.vivo.gamewatch	uninstall	Recommended	隐藏的游戏相关中文组件。
+com.vivo.globalsearch	uninstall	Recommended	全局中文搜索服务。
+com.vivo.healthwidget	uninstall	Recommended	健康桌面小部件。
+com.vivo.iotserver	uninstall	Recommended	Jovi 智能物联服务。
+com.vivo.magazine	uninstall	Recommended	含跟踪器的锁屏画报服务。
+com.vivo.minscreen	uninstall	Recommended	小屏模式可选功能。
+com.vivo.motionrecognition	uninstall	Recommended	智能体感与手势功能。
+com.vivo.musicwidgetmix	uninstall	Recommended	音乐桌面小部件。
+com.vivo.nps	uninstall	Recommended	vivo/iQOO 用户体验调查。
+com.vivo.numbermark	uninstall	Recommended	号码标记服务，属于可选功能。
+com.vivo.puresearch	uninstall	Recommended	桌面搜索栏小部件。
+com.vivo.pushservice	uninstall	Recommended	vivo 推送服务，含跟踪组件。
+com.vivo.quickpay	uninstall	Recommended	vivo 快捷支付服务。
+com.vivo.safecenter	uninstall	Recommended	vivo 安全中心可选组件。
+com.vivo.secime.service	uninstall	Recommended	中文安全输入法服务。
+com.vivo.setupwizard	uninstall	Recommended	仅用于首次开机设置。
+com.vivo.smartLife	uninstall	Recommended	Jovi 智能家居互联服务。
+com.vivo.smartanswer	uninstall	Recommended	智能接听可选功能。
+com.vivo.smartunlock	uninstall	Recommended	通过蓝牙设备智能解锁。
+com.vivo.space	uninstall	Recommended	仅打开 vivo 官方网站。
+com.vivo.timerwidget	uninstall	Recommended	桌面闹钟小部件。
+com.vivo.upnpserver	uninstall	Recommended	手机投屏相关服务。
+com.vivo.vhome	uninstall	Recommended	智能遥控功能。
+com.vivo.vhomeguide	uninstall	Recommended	智能遥控引导与建议。
+com.vivo.vibrator4d	uninstall	Recommended	游戏振动反馈组件。
+com.vivo.video.floating	uninstall	Recommended	视频通话美颜功能。
+com.vivo.videoeditor	uninstall	Recommended	视频剪辑应用。
+com.vivo.vivokaraoke	uninstall	Recommended	移动 KTV 应用。
+com.vivo.vms	uninstall	Recommended	未使用的 vivo 中文框架组件。
+com.vivo.voicewakeup	uninstall	Recommended	持续监听唤醒词的语音助手。
+com.vivo.vtouch	uninstall	Recommended	收集数据的智慧视觉服务。
+com.vivo.wallet	uninstall	Recommended	vivo 钱包中文服务。
+com.vivo.weather	uninstall	Recommended	含中文跟踪器的天气应用。
+com.vivo.weather.provider	uninstall	Recommended	含中文跟踪器的天气存储服务。
+com.vivo.widget.cleanspeed	uninstall	Recommended	清理加速桌面小部件。
+com.vivo.widget.gallery	uninstall	Recommended	相册精选桌面小部件。
+com.vivo.widgetweather	uninstall	Recommended	天气桌面小部件。
+com.vivotouchscreen.synadeltadiff	uninstall	Recommended	触摸屏测试组件。
+com.vos.user.vit	uninstall	Recommended	设备测试组件。
+com.ximalaya.ting.android	uninstall	Recommended	喜马拉雅第三方应用。
+com.xingin.xhs	uninstall	Recommended	小红书第三方应用。
+com.xunmeng.pinduoduo	uninstall	Recommended	拼多多第三方应用。
+com.youku.phone	uninstall	Recommended	优酷第三方应用。
+tv.danmaku.bili	uninstall	Recommended	哔哩哔哩第三方应用。
+vendor.qti.qesdk.sysservice	uninstall	Recommended	调试与日志服务。
+android.qvaoverlay.common	uninstall	Advanced	无代码的资源覆盖，可安全移除。
+com.android.bbkmusic	uninstall	Advanced	含中文跟踪器的 i 音乐应用。
+com.android.bluetoothmidiservice	uninstall	Advanced	蓝牙 MIDI 设备支持，可选。
+com.android.browser	uninstall	Advanced	默认浏览器，可由其他浏览器替代。
+com.android.calllogbackup	uninstall	Advanced	通话记录备份与恢复功能。
+com.android.contacts	uninstall	Advanced	默认联系人应用，可由其他应用替代。
+com.android.cts.ctsshim	uninstall	Advanced	厂商兼容性测试组件。
+com.android.health.connect.backuprestore	uninstall	Advanced	健康数据备份恢复功能。
+com.android.healthconnect.controller	uninstall	Advanced	健康数据与访问权限管理应用。
+com.android.providers.downloads.ui	uninstall	Advanced	下载管理界面，可能含广告跟踪。
+com.android.sharedstoragebackup	uninstall	Advanced	共享存储备份组件。
+com.android.systemui.overlay.common	uninstall	Advanced	首次设置快捷方式相关资源覆盖。
+com.android.systemui.plugin.globalactions.wallet	uninstall	Advanced	电源菜单中的 Google Pay 卡片。
+com.android.wallpaperbackup	uninstall	Advanced	壁纸及元数据备份组件。
+com.android.wallpapercropper	uninstall	Advanced	壁纸裁剪工具。
+com.baidu.input_vivo	uninstall	Advanced	百度 vivo 定制键盘，权限过多且可替代。
+com.bbk.appstore	uninstall	Advanced	vivo 应用商店。
+com.bbk.calendar	uninstall	Advanced	默认日历应用，权限过多且可替代。
+com.google.android.marvin.talkback	uninstall	Advanced	Android 无障碍套件，可替代。
+com.google.android.printservice.recommendation	uninstall	Advanced	打印服务推荐组件，不影响基本打印。
+com.google.android.syncadapters.calendar	uninstall	Advanced	Google 日历同步适配器。
+com.qualcomm.wfd.service	uninstall	Advanced	Miracast 无线投屏服务。
+com.vivo.card	uninstall	Advanced	智能侧边栏功能。
+com.vivo.email	uninstall	Advanced	闭源电子邮件应用，可替代。
+com.vivo.gallery	uninstall	Advanced	含中文跟踪器的 vivo 相册，可替代。
+com.vivo.hiboard	uninstall	Advanced	智能桌面组件，权限过多。
+com.vivo.hybrid	uninstall	Advanced	快应用运行支持，权限范围大。
+com.vivo.share	uninstall	Advanced	vivo 设备与电脑互传服务。
+com.vos.as.vit	uninstall	Advanced	设备测试组件。
+vendor.qti.data.txpwradmin	uninstall	Advanced	收集网络和设备状态的隐藏统计服务。
+com.android.vending	uninstall	Expert	Google Play 商店，可由其他应用商店替代。
+com.bbk.account	uninstall	Expert	vivo 账号服务，移除后相关账号功能不可用。
+com.vivo.game	uninstall	Expert	游戏空间可选服务。
+com.vivo.gamecube	uninstall	Expert	游戏魔盒优化服务。
+com.vivo.sdkplugin	uninstall	Expert	vivo 账号与支付 SDK 插件。
+com.baidu.carlife.vivo	uninstall	Preload	预装车机互联组件，可由其他方案替代。
+com.vivo.browser.novel.widget	uninstall	Preload	预装浏览器小说小部件。
+com.jingdong.app.mall	uninstall	Preload	预装京东购物应用。
+com.kaixinkan.ugc.video	uninstall	Preload	预装短视频应用。
+com.vivo.sosappwidget	uninstall	Preload	预装紧急应用小部件，系统紧急信息未移除。
+com.vivo.healthcode	uninstall	Preload	预装健康码组件。
+com.vivo.video.widget	uninstall	Preload	预装视频桌面小部件。
+com.xs.fm	uninstall	Preload	预装番茄畅听音频应用。
+com.vivo.widget.iot	uninstall	Preload	预装智能家居小部件。
+com.vivo.familycare.widget	uninstall	Preload	预装家庭关怀小部件。
+com.chaozh.iReader	uninstall	Preload	预装电子书应用。
+cn.com.omronhealthcare.omronplus.vivo	uninstall	Preload	预装欧姆龙健康组件。
+com.kaixinkan.ugc.video.atom	uninstall	Preload	预装短视频小部件。
+com.vivo.widget.vhome	uninstall	Preload	预装智能遥控小部件。
+com.xtc.originwidget	uninstall	Preload	预装儿童手表小部件。
+com.vivo.minigamecenter	uninstall	Preload	预装小游戏中心。
+com.taobao.taobao	uninstall	Preload	预装淘宝购物应用。
+com.vivo.nightpearl	uninstall	Recommended	熄屏显示内容服务，与锁屏瞬间的渐变动画无关。
+com.google.android.gms	uninstall	Expert	Google Play 服务，已禁用以减少后台活动。
+com.google.android.gsf	uninstall	Expert	Google 服务框架，已禁用。
+com.android.bbkcalculator	uninstall	OEM	预装计算器应用。
+com.android.bbksoundrecorder	uninstall	OEM	预装录音应用。
+com.android.notes	uninstall	OEM	预装原子笔记应用。
+com.android.filemanager	uninstall	OEM	预装文件管理应用。
+com.android.role.notes.enabled	uninstall	Advanced	笔记默认角色覆盖，可替代。
+com.bbk.iqoo.feedback	uninstall	OEM	预装反馈应用。
+com.funtouch.uiengine	uninstall	Expert	锁屏样式引擎，可选。
+com.iqoo.secure	uninstall	Expert	i管家预装安全应用。
+com.mobile.cos.iroaming	uninstall	OEM	预装国际漫游服务。
+com.mobile.iroaming	uninstall	Advanced	预装漫游数据组件。
+com.ringclip	uninstall	Expert	预装铃声剪辑应用。
+com.sohu.inputmethod.sogou.vivo	uninstall	OEM	预装搜狗定制输入法。
+com.vivo.Tips	uninstall	OEM	预装使用技巧应用。
+com.vivo.agent	uninstall	OEM	Jovi 语音助手。
+com.vivo.ai.copilot	uninstall	OEM	蓝心小V AI 助手。
+com.vivo.ai.gptagent	uninstall	OEM	智慧体 AI 组件。
+com.vivo.aiengine	uninstall	OEM	AI 服务引擎。
+com.vivo.aiservice	uninstall	OEM	AI 服务组件。
+com.vivo.alldocuments	uninstall	OEM	预装文档查看器。
+com.vivo.appfilter	uninstall	Expert	应用自启动过滤组件。
+com.vivo.are	uninstall	OEM	应用推荐组件。
+com.vivo.base.gallery	uninstall	OEM	基础相册组件。
+com.vivo.base.player	uninstall	OEM	基础音乐播放组件。
+com.vivo.base.vtouch	uninstall	OEM	Jovi Lens 识别组件。
+com.vivo.car.networking	uninstall	OEM	车机互联组件。
+com.vivo.carlauncher	uninstall	OEM	车机桌面组件。
+com.vivo.childrenmode	uninstall	OEM	儿童模式。
+com.vivo.cipherchain	uninstall	OEM	预装密码保险箱。
+com.vivo.countdownwidget	uninstall	OEM	预装倒计时小部件。
+com.vivo.devicepower	uninstall	OEM	设备电池组件。
+com.vivo.familycare.local	uninstall	OEM	数字健康/家庭关怀组件。
+com.vivo.gamespace	uninstall	OEM	游戏空间。
+com.vivo.gametrain	uninstall	OEM	游戏声音定位训练组件。
+com.vivo.health	uninstall	OEM	vivo 健康。
+com.vivo.healthservice	uninstall	OEM	健康后台服务。
+com.vivo.hover	uninstall	OEM	悬浮语音降噪组件。
+com.vivo.launchercopilot	uninstall	OEM	桌面 AI 助手组件。
+com.vivo.livewallpaper.behaviorcity	uninstall	OEM	动态壁纸组件。
+com.vivo.livewallpaper.behavioriqoo	uninstall	OEM	动态壁纸组件。
+com.vivo.livewallpaper.behaviormountain	uninstall	OEM	动态壁纸组件。
+com.vivo.livewallpaper.behaviorskylight	uninstall	OEM	动态壁纸组件。
+com.vivo.networkimprove	uninstall	Recommended	网络优化遥测组件。
+com.vivo.pay	uninstall	OEM	多场景支付服务。
+com.vivo.pcsuite	uninstall	OEM	多屏互连办公组件。
+com.vivo.pem	uninstall	Expert	电源管理组件。
+com.vivo.phonehandoff	uninstall	OEM	通话接力组件。
+com.vivo.privacylauncher	uninstall	OEM	隐私桌面组件。
+com.vivo.remoteassistant	uninstall	OEM	远程协助。
+com.vivo.screenagent	uninstall	OEM	屏幕识别助手。
+com.vivo.smartmultiwindow	uninstall	Expert	智能多任务。
+com.vivo.smartoffice	uninstall	OEM	预装文档应用。
+com.vivo.smartremote	uninstall	OEM	智能遥控。
+com.vivo.translator	uninstall	OEM	预装翻译应用。
+com.vivo.visionaid.builtin	uninstall	OEM	相机视觉辅助组件。
+com.vivo.vivoconsole	uninstall	OEM	开发者控制台。
+com.vivo.vmdri	uninstall	OEM	多设备互联服务。
+com.vivo.voicerecognition	uninstall	OEM	声音识别组件。
+com.vivo.widget.calendar	uninstall	OEM	日历小部件。
+com.vivo.widget.healthcare	uninstall	OEM	健康小部件。
+com.vivo.widget.timemanager	uninstall	OEM	屏幕时间小部件。
+com.vivo.xspace	uninstall	OEM	隐私空间。
+com.bbk.updater	uninstall	Expert	系统更新组件，约每 3 小时轮询 sysupgrade.vivo.com.cn，卸载后无法接收 OTA。
+com.vivo.moodcube	uninstall	OEM	系统定制应用，会向 stappupgrade.vivo.com.cn 上报。
+com.vivo.pie	uninstall	OEM	功耗洞察引擎，内含 vcode 事件采集 SDK，向 vcode-or.vivo.com.cn 上报。
+com.vivo.accessibility	uninstall	OEM	无障碍增强服务，卸载后失去 vivo 无障碍功能，会向 appupgrade.vivo.com.cn 上报。
+com.vivo.base.agent	uninstall	OEM	Jovi 语音助手，卸载后语音助手不可用，会向 appcontentapi.vivo.com.cn 上报。
+com.vivo.accessibilityenhance	uninstall	OEM	无障碍增强常驻服务，卸载后相关增强功能失效。
+com.vivo.ai.base.copilot	uninstall	OEM	AI 助手基础组件，卸载后 AI 助手相关功能不可用。
+com.bbk.lite.theme	uninstall	OEM	主题资源组件，卸载后主题、沉浸式资源与自定义时钟表盘不可用，含广告上报域名。
+com.vivo.connbase	uninstall	OEM	多设备互联服务，卸载后多屏互联与设备互联不可用。
+com.vivo.connbase.connectcenter	uninstall	OEM	连接中心服务，卸载后连接中心不可用。
+com.vivo.connbase.sysui	uninstall	OEM	控制中心互联入口插件，卸载后该入口失效。
+com.vivo.nfcbaseapp	uninstall	OEM	vivo NFC 上层组件，卸载后卡包（门禁/公交/车钥匙）与 NFC 弹窗不可用，系统 NFC 基础功能不受影响。
+com.vivo.sos	uninstall	OEM	SOS 紧急求助，卸载后连按电源键紧急求助失效，112 紧急呼叫不受影响。
+com.vivo.connbase.deviceaccessory	uninstall	OEM	设备发现服务，卸载后无法发现附近设备，互联相关功能不可用。
