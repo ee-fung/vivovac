@@ -1,6 +1,6 @@
 # VivoVac
 
-一键卸载OriginOS 260+款预装软件，并实现静默安装。
+卸载vivo预置应用的Python脚本。
 
 ## 用法
 
@@ -9,6 +9,4 @@
 ./vac.py undo
 ```
 
-点击[这里](PACKAGES.md)查看移除的软件包。
-
-静默安装需要支持Shizuku的安装器。
+点击[这里](PACKAGES.md)查看已移除的软件包列表。
