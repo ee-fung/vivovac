@@ -12,7 +12,3 @@
 点击[这里](PACKAGES.md)查看移除的软件包。
 
 静默安装需要支持Shizuku的安装器。
-
-## 许可
-
-MIT，见[LICENSE](LICENSE)。
